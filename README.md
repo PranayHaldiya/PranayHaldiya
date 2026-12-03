@@ -26,7 +26,7 @@ I'm a software engineer at [Corsair](https://corsair.dev) (YC W25), remote from 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" alt="My GitHub contributions in the last year, active days and longest streak">
+  <img src="assets/stats-light.svg" alt="My GitHub contributions, current streak and longest streak">
 </picture>
 
 [Website](https://pranayhaldiya.dev) · [Resume](https://pranayhaldiya.dev/resume) · [LinkedIn](https://www.linkedin.com/in/pranay-haldiya-387116253) · [X](https://x.com/pranay_haldiya) · [Email](mailto:pranayhaldiya8127@gmail.com)
