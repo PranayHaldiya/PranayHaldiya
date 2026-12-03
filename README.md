@@ -1,88 +1,32 @@
-<h1 align="center">Hi 👋, I'm Pranay Haldiya</h1>
-<h3 align="center">Software Developer | AI | Web3 | Tech Enthusiast</h3>
+### Hi, I'm Pranay
 
-<p align="center">
-  Passionate about building scalable software, intelligent AI systems, and modern Web3 applications.
-</p>
+I'm a software engineer at [Corsair](https://corsair.dev) (YC W25), remote from Jaipur, India. I work on its MCP gateway, one URL that connects Claude, ChatGPT, Cursor and Codex to 700+ apps, and on the [open-source integration SDK](https://github.com/corsairdev/corsair) behind it.
 
----
+#### At Corsair
 
-## ⚙️ Tech Stack
+- 21 new plugins for the SDK, including [AWS](https://github.com/corsairdev/corsair/tree/main/packages/aws) (2,649 operations), [Kernel](https://github.com/corsairdev/corsair/tree/main/packages/kernel), [Tailscale](https://github.com/corsairdev/corsair/tree/main/packages/tailscale) and [ElevenLabs](https://github.com/corsairdev/corsair/tree/main/packages/elevenlabs), and a rebuilt [Cloudflare](https://github.com/corsairdev/corsair/tree/main/packages/cloudflare) plugin (3,352 operations).
+- [Agent signup](https://docs.corsair.dev/cloud/agent-signup): an AI agent makes its own account with one HTTP call, and its person claims it later.
+- MCP SDK v2 and the 2026-07-28 protocol on the gateway, long jobs as MCP tasks, pay-per-call billing, and npm releases on every merge of a 700+ package monorepo.
 
-### Programming Languages
-[![My Skills](https://skillicons.dev/icons?i=java,python,js,ts,cpp,c,rust&theme=light)](https://skills.thijs.gg)
+#### Before that
 
-### Front-End Technologies
-[![My Skills](https://skillicons.dev/icons?i=nextjs,react,html,css,tailwind,materialui,bootstrap&theme=light)](https://skills.thijs.gg)
+- **Roger (YC S24).** Built Roger Ads, which turns a company's website into ads and launches them on Meta (35+ customer organizations), and an iMessage agent with 630+ users.
+- **Metaverse Ventures.** Shipped 10+ Web3 dApps and AI platforms on EVM chains and Solana.
 
-### Back-End Technologies
-[![My Skills](https://skillicons.dev/icons?i=nodejs,firebase,express,django,fastapi,nestjs&theme=light)](https://skills.thijs.gg)
+#### Things I've built
 
-### Databases
-[![My Skills](https://skillicons.dev/icons?i=mongodb,redis,supabase&theme=light)](https://skills.thijs.gg)
+- [software-factory](https://github.com/PranayHaldiya/software-factory): label a GitHub issue and AI stations take it to a reviewed, tested pull request.
+- [AgentEconomy](https://github.com/PranayHaldiya/AgentEconomy): three AI agents that pay each other per call in USDC over x402.
+- [Launch Studio](https://github.com/PranayHaldiya/Launch-Studio-AI): paste a product URL, get a promo video with voiceover, music and sound effects.
+- [PhantomBid](https://github.com/PranayHaldiya/PhantomBid): sealed-bid auctions on Solana where nobody sees a bid until it settles.
+- [Cage Proxy](https://github.com/PranayHaldiya/cage-proxy): run the Claude Agent SDK on OpenRouter or Gemini models.
+- [pmx](https://github.com/PranayHaldiya/prediction-market-cli): a Rust CLI for prediction markets, with JSON output for agents.
 
-### Tools & Platforms
-[![My Skills](https://skillicons.dev/icons?i=powershell,vscode,replit,vite,md,git,github,postman,netlify,vercel,aws,gcp,figma,docker,kubernetes&theme=light)](https://skills.thijs.gg)
+**I work in** TypeScript, Python, Rust and Solidity, with Next.js, tRPC, Postgres, Drizzle, Prisma, BullMQ, MCP, Vercel AI SDK, Claude Agent SDK, Solana and Anchor.
 
-### AI / Agentic Stack
-<p align="left">
-  <img src="https://img.shields.io/badge/AI%20SDK-black?style=for-the-badge&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Agno-4B8BBE?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-121212?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/Mastra-000000?style=for-the-badge&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChatGPT-000000?style=for-the-badge&logo=openai&logoColor=white" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" alt="My GitHub contributions in the last year, active days and longest streak">
+</picture>
 
-### Web3
-<p align="left">
-  <img src="https://img.shields.io/badge/EVM-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" />
-  <img src="https://img.shields.io/badge/Solana-000000?style=for-the-badge&logo=solana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anchor-1C1C1C?style=for-the-badge&logoColor=white" />
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=PranayHaldiya&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PranayHaldiya&layout=compact&langs_count=8&theme=tokyonight"/>
-</div>
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=PranayHaldiya&theme=tokyonight)
-
-</div>
-
----
-
-## 📈 Activity Graph
-
-<div align="center">
-  <a href="https://github.com/PranayHaldiya">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=PranayHaldiya&theme=tokyo-night&cache_seconds=1800" />
-  </a>
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/pranay-haldiya-387116253" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
-  
-  <a href="https://x.com/pranay_haldiya" target="_blank">
-    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" height="35" />
-  </a>
-  
-  <a href="mailto:pranayhaldiya8127@gmail.com">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-  
-  <a href="https://www.youtube.com/@pranayhaldiya" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=YouTube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo" />
-  </a>
-</div>
+[Website](https://pranayhaldiya.dev) · [Resume](https://pranayhaldiya.dev/resume) · [LinkedIn](https://www.linkedin.com/in/pranay-haldiya-387116253) · [X](https://x.com/pranay_haldiya) · [Email](mailto:pranayhaldiya8127@gmail.com)
