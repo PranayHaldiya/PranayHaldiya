@@ -1,6 +1,6 @@
 ### Hi, I'm Pranay
 
-I'm a software engineer at [Corsair](https://corsair.dev) (YC W25), remote from Jaipur, India. I work on its MCP gateway, one URL that connects Claude, ChatGPT, Cursor and Codex to 700+ apps, and on the [open-source integration SDK](https://github.com/corsairdev/corsair) behind it.
+I'm a software engineer at [Corsair](https://corsair.dev) (YC W25), remote from Jaipur, India. I work on its MCP gateway, one URL that connects Claude, ChatGPT, Cursor and Codex to 1700+ apps, and on the [open-source integration SDK](https://github.com/corsairdev/corsair) behind it.
 
 #### At Corsair
 
