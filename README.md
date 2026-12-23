@@ -6,7 +6,7 @@ I'm a software engineer at [Corsair](https://corsair.dev) (YC W25), remote from 
 
 - 21 new plugins for the SDK, including [AWS](https://github.com/corsairdev/corsair/tree/main/packages/aws) (2,649 operations), [Kernel](https://github.com/corsairdev/corsair/tree/main/packages/kernel), [Tailscale](https://github.com/corsairdev/corsair/tree/main/packages/tailscale) and [ElevenLabs](https://github.com/corsairdev/corsair/tree/main/packages/elevenlabs), and a rebuilt [Cloudflare](https://github.com/corsairdev/corsair/tree/main/packages/cloudflare) plugin (3,352 operations).
 - [Agent signup](https://docs.corsair.dev/cloud/agent-signup): an AI agent makes its own account with one HTTP call, and its person claims it later.
-- MCP SDK v2 and the 2026-07-28 protocol on the gateway, long jobs as MCP tasks, pay-per-call billing, and npm releases on every merge of a 700+ package monorepo.
+- MCP SDK v2 and the 2026-07-28 protocol on the gateway, long jobs as MCP tasks, pay-per-call billing, and npm releases on every merge of a 1700+ package monorepo.
 
 #### Before that
 
